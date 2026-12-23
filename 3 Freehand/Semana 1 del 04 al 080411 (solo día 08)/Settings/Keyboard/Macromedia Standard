@@ -1,0 +1,2917 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear</string>
+		<key>Command Number</key>
+		<integer>102</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>65</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+A</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover hacia atrás</string>
+		<key>Command Number</key>
+		<integer>104</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>125</integer>
+				<key>Key Description</key>
+				<string>Comando+Flecha abajo</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Fusión</string>
+		<key>Command Number</key>
+		<integer>105</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>66</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+B</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Unir al trazado</string>
+		<key>Command Number</key>
+		<integer>106</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>89</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Y</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Clonar</string>
+		<key>Command Number</key>
+		<integer>108</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>68</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+D</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Cerrar</string>
+		<key>Command Number</key>
+		<integer>109</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>87</integer>
+				<key>Key Description</key>
+				<string>Comando+W</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Muestras</string>
+		<key>Command Number</key>
+		<integer>110</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>101</integer>
+				<key>Key Description</key>
+				<string>Comando+F9</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mezclador de colores</string>
+		<key>Command Number</key>
+		<integer>111</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>101</integer>
+				<key>Key Description</key>
+				<string>Mayús+F9</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>67</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+C</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Convertir en trazados</string>
+		<key>Command Number</key>
+		<integer>112</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>80</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+P</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Cortar contenido</string>
+		<key>Command Number</key>
+		<integer>115</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>88</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+X</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Guión de división</string>
+		<key>Command Number</key>
+		<integer>116</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>45</integer>
+				<key>Key Description</key>
+				<string>Comando+-</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Duplicar</string>
+		<key>Command Number</key>
+		<integer>117</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>68</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+D</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Espacio m</string>
+		<key>Command Number</key>
+		<integer>122</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>77</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+M</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Espacio n</string>
+		<key>Command Number</key>
+		<integer>123</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>78</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+N</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Ajustar a página</string>
+		<key>Command Number</key>
+		<integer>126</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>87</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+W</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Fluir dentro del trazado</string>
+		<key>Command Number</key>
+		<integer>127</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>85</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+U</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover hacia adelante</string>
+		<key>Command Number</key>
+		<integer>128</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>126</integer>
+				<key>Key Description</key>
+				<string>Comando+Flecha arriba</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Cuadrícula</string>
+		<key>Command Number</key>
+		<integer>129</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>71</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+G</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Agrupar</string>
+		<key>Command Number</key>
+		<integer>130</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>71</integer>
+				<key>Key Description</key>
+				<string>Comando+G</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Guías</string>
+		<key>Command Number</key>
+		<integer>131</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>59</integer>
+				<key>Key Description</key>
+				<string>Comando+;</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Unir</string>
+		<key>Command Number</key>
+		<integer>135</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>74</integer>
+				<key>Key Description</key>
+				<string>Comando+J</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Bloquear</string>
+		<key>Command Number</key>
+		<integer>136</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Bloquear guías</string>
+		<key>Command Number</key>
+		<integer>137</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>59</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+;</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Nuevo</string>
+		<key>Command Number</key>
+		<integer>138</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>78</integer>
+				<key>Key Description</key>
+				<string>Comando+N</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Abrir</string>
+		<key>Command Number</key>
+		<integer>140</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>79</integer>
+				<key>Key Description</key>
+				<string>Comando+O</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Pegar dentro</string>
+		<key>Command Number</key>
+		<integer>145</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>86</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+V</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Importar...</string>
+		<key>Command Number</key>
+		<integer>146</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>82</integer>
+				<key>Key Description</key>
+				<string>Comando+R</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Esquema</string>
+		<key>Command Number</key>
+		<integer>148</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>75</integer>
+				<key>Key Description</key>
+				<string>Comando+K</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Imprimir...</string>
+		<key>Command Number</key>
+		<integer>149</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>80</integer>
+				<key>Key Description</key>
+				<string>Comando+P</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Rehacer</string>
+		<key>Command Number</key>
+		<integer>153</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>89</integer>
+				<key>Key Description</key>
+				<string>Comando+Y</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>90</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Z</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reglas de página</string>
+		<key>Command Number</key>
+		<integer>156</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>82</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+R</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Guardar</string>
+		<key>Command Number</key>
+		<integer>157</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>83</integer>
+				<key>Key Description</key>
+				<string>Comando+S</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Guardar como...</string>
+		<key>Command Number</key>
+		<integer>158</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>83</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+S</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar todo en el documento</string>
+		<key>Command Number</key>
+		<integer>159</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>65</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+A</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Number</key>
+		<integer>160</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>66</integer>
+				<key>Key Description</key>
+				<string>Comando+B</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Number</key>
+		<integer>161</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>79</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+O</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Number</key>
+		<integer>163</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>73</integer>
+				<key>Key Description</key>
+				<string>Comando+I</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Fluir alrededor de la selección</string>
+		<key>Command Number</key>
+		<integer>167</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>87</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+W</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Ajustar a cuadrícula</string>
+		<key>Command Number</key>
+		<integer>170</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>71</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+G</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Ajustar a punto</string>
+		<key>Command Number</key>
+		<integer>171</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>39</integer>
+				<key>Key Description</key>
+				<string>Comando+'</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Ajustar a guías</string>
+		<key>Command Number</key>
+		<integer>172</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>59</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+;</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Dividir</string>
+		<key>Command Number</key>
+		<integer>173</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>74</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+J</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Estilos</string>
+		<key>Command Number</key>
+		<integer>174</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>103</integer>
+				<key>Key Description</key>
+				<string>Mayús+F11</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>20</integer>
+				<key>Key Description</key>
+				<string>Comando+3</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Espacio fino</string>
+		<key>Command Number</key>
+		<integer>178</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>84</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+T</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Enviar al fondo</string>
+		<key>Command Number</key>
+		<integer>179</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>125</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Flecha abajo</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Traer al frente</string>
+		<key>Command Number</key>
+		<integer>180</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>126</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Flecha arriba</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Herramientas</string>
+		<key>Command Number</key>
+		<integer>181</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>120</integer>
+				<key>Key Description</key>
+				<string>Comando+F2</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Volver a transformar</string>
+		<key>Command Number</key>
+		<integer>184</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>44</integer>
+				<key>Key Description</key>
+				<string>Comando+,</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Deshacer</string>
+		<key>Command Number</key>
+		<integer>186</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>90</integer>
+				<key>Key Description</key>
+				<string>Comando+Z</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Desagrupar</string>
+		<key>Command Number</key>
+		<integer>187</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>71</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+G</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Desbloquear</string>
+		<key>Command Number</key>
+		<integer>188</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Tamaño más pequeño</string>
+		<key>Command Number</key>
+		<integer>190</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>44</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+,</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Tamaño más grande</string>
+		<key>Command Number</key>
+		<integer>191</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>46</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+.</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Exportar...</string>
+		<key>Command Number</key>
+		<integer>193</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>82</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+R</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Capas</string>
+		<key>Command Number</key>
+		<integer>194</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>120</integer>
+				<key>Key Description</key>
+				<string>F2</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>22</integer>
+				<key>Key Description</key>
+				<string>Comando+6</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Ajustar todo</string>
+		<key>Command Number</key>
+		<integer>205</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>29</integer>
+				<key>Key Description</key>
+				<string>Comando+0</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Trazo más grueso</string>
+		<key>Command Number</key>
+		<integer>207</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>46</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+.</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Más fino</string>
+		<key>Command Number</key>
+		<integer>208</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>44</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+,</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Repetir último Xtra</string>
+		<key>Command Number</key>
+		<integer>210</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>61</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+=</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Nueva ventana</string>
+		<key>Command Number</key>
+		<integer>212</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>78</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+N</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reglas de texto</string>
+		<key>Command Number</key>
+		<integer>219</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>47</integer>
+				<key>Key Description</key>
+				<string>Comando+/</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Paneles</string>
+		<key>Command Number</key>
+		<integer>224</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>118</integer>
+				<key>Key Description</key>
+				<string>F4</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>72</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+H</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar todo</string>
+		<key>Command Number</key>
+		<integer>225</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>65</integer>
+				<key>Key Description</key>
+				<string>Comando+A</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Pegar atributos</string>
+		<key>Command Number</key>
+		<integer>228</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>86</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+V</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Rectángulo (R)</string>
+		<key>Command Number</key>
+		<integer>229</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>122</integer>
+				<key>Key Description</key>
+				<string>Mayús+F1</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Polígono (G)</string>
+		<key>Command Number</key>
+		<integer>230</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>100</integer>
+				<key>Key Description</key>
+				<string>Mayús+F8</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Elipse (O, 3)</string>
+		<key>Command Number</key>
+		<integer>231</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>99</integer>
+				<key>Key Description</key>
+				<string>Mayús+F3</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Línea (N)</string>
+		<key>Command Number</key>
+		<integer>232</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>118</integer>
+				<key>Key Description</key>
+				<string>Mayús+F4</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Lápiz (Y)</string>
+		<key>Command Number</key>
+		<integer>233</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>96</integer>
+				<key>Key Description</key>
+				<string>Mayús+F5</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Pluma (P)</string>
+		<key>Command Number</key>
+		<integer>234</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>97</integer>
+				<key>Key Description</key>
+				<string>Mayús+F6</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Cuchilla (K, 7)</string>
+		<key>Command Number</key>
+		<integer>235</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>98</integer>
+				<key>Key Description</key>
+				<string>Mayús+F7</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Curva Bezier (B, 8)</string>
+		<key>Command Number</key>
+		<integer>236</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>120</integer>
+				<key>Key Description</key>
+				<string>Mayús+F2</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Texto (T)</string>
+		<key>Command Number</key>
+		<integer>237</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>101</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+F9</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Puntero (V, 0)</string>
+		<key>Command Number</key>
+		<integer>238</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>109</integer>
+				<key>Key Description</key>
+				<string>Mayús+F10</string>
+				<key>Key Modifiers</key>
+				<integer>9</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Página anterior</string>
+		<key>Command Number</key>
+		<integer>239</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>116</integer>
+				<key>Key Description</key>
+				<string>Comando+Retroceder página</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Página siguiente</string>
+		<key>Command Number</key>
+		<integer>240</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>121</integer>
+				<key>Key Description</key>
+				<string>Comando+Avanzar página</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Resaltado</string>
+		<key>Command Number</key>
+		<integer>244</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>72</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+H</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Tachado...</string>
+		<key>Command Number</key>
+		<integer>245</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>83</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+S</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Subrayado...</string>
+		<key>Command Number</key>
+		<integer>246</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>85</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+U</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear a la izquierda</string>
+		<key>Command Number</key>
+		<integer>247</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear a la derecha</string>
+		<key>Command Number</key>
+		<integer>248</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>82</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+R</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Justificar</string>
+		<key>Command Number</key>
+		<integer>249</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>74</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+J</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear en el centro</string>
+		<key>Command Number</key>
+		<integer>250</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>67</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+C</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Inspector de objetos</string>
+		<key>Command Number</key>
+		<integer>256</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>99</integer>
+				<key>Key Description</key>
+				<string>Control+F3</string>
+				<key>Key Modifiers</key>
+				<integer>12</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Editor de texto</string>
+		<key>Command Number</key>
+		<integer>262</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>69</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+E</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>No seleccionar ninguno</string>
+		<key>Command Number</key>
+		<integer>270</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>68</integer>
+				<key>Key Description</key>
+				<string>Comando+D</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Buscar gráficos</string>
+		<key>Command Number</key>
+		<integer>271</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>70</integer>
+				<key>Key Description</key>
+				<string>Comando+F</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Ajustar selección</string>
+		<key>Command Number</key>
+		<integer>273</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>29</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+0</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Barras de herramientas</string>
+		<key>Command Number</key>
+		<integer>274</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>84</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+T</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Escala...</string>
+		<key>Command Number</key>
+		<integer>285</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>109</integer>
+				<key>Key Description</key>
+				<string>Comando+F10</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Girar...</string>
+		<key>Command Number</key>
+		<integer>286</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>105</integer>
+				<key>Key Description</key>
+				<string>Comando+F13</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Sesgar...</string>
+		<key>Command Number</key>
+		<integer>288</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>103</integer>
+				<key>Key Description</key>
+				<string>Comando+F11</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Unir objeto fusionado al trazado</string>
+		<key>Command Number</key>
+		<integer>294</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>66</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+B</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Volver a alinear</string>
+		<key>Command Number</key>
+		<integer>296</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>65</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+A</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear arriba</string>
+		<key>Command Number</key>
+		<integer>302</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>21</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+4</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear a la derecha</string>
+		<key>Command Number</key>
+		<integer>303</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>20</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+3</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear centro horizontal</string>
+		<key>Command Number</key>
+		<integer>304</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>23</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+5</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear abajo</string>
+		<key>Command Number</key>
+		<integer>305</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>22</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+6</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear a la izquierda</string>
+		<key>Command Number</key>
+		<integer>306</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>18</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+1</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Alinear centro vertical</string>
+		<key>Command Number</key>
+		<integer>307</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>19</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+2</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reflejar</string>
+		<key>Command Number</key>
+		<integer>308</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>101</integer>
+				<key>Key Description</key>
+				<string>F9</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Escala</string>
+		<key>Command Number</key>
+		<integer>309</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>109</integer>
+				<key>Key Description</key>
+				<string>F10</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Girar</string>
+		<key>Command Number</key>
+		<integer>311</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>105</integer>
+				<key>Key Description</key>
+				<string>F13</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Modo rápido</string>
+		<key>Command Number</key>
+		<integer>315</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>75</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+K</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Convertir en imagen</string>
+		<key>Command Number</key>
+		<integer>340</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>90</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+Z</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Interlineado fijo</string>
+		<key>Command Number</key>
+		<integer>347</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Interlineado porcentual</string>
+		<key>Command Number</key>
+		<integer>348</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Interlineado adicional</string>
+		<key>Command Number</key>
+		<integer>349</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Tipo de interlineado</string>
+		<key>Command Number</key>
+		<integer>360</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>76</integer>
+				<key>Key Description</key>
+				<string>Comando+L</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover a la palabra anterior</string>
+		<key>Command Number</key>
+		<integer>416</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>123</integer>
+				<key>Key Description</key>
+				<string>Comando+Flecha izquierda</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover a la palabra siguiente</string>
+		<key>Command Number</key>
+		<integer>417</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>124</integer>
+				<key>Key Description</key>
+				<string>Comando+Flecha derecha</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover al principio de frase</string>
+		<key>Command Number</key>
+		<integer>422</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>89</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad 7</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover al final de frase</string>
+		<key>Command Number</key>
+		<integer>423</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>83</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad 1</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover al principio del artículo</string>
+		<key>Command Number</key>
+		<integer>424</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>115</integer>
+				<key>Key Description</key>
+				<string>Comando+Inicio</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Mover al final del artículo</string>
+		<key>Command Number</key>
+		<integer>425</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>119</integer>
+				<key>Key Description</key>
+				<string>Comando+Fin</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar palabra anterior</string>
+		<key>Command Number</key>
+		<integer>432</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>123</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Flecha izquierda</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar palabra siguiente</string>
+		<key>Command Number</key>
+		<integer>433</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>124</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Flecha derecha</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar hasta principio de frase</string>
+		<key>Command Number</key>
+		<integer>438</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>91</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad 8</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar hasta final de frase</string>
+		<key>Command Number</key>
+		<integer>439</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>84</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad 2</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar hasta el principio del artículo</string>
+		<key>Command Number</key>
+		<integer>440</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>115</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Inicio</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Seleccionar hasta final del artículo</string>
+		<key>Command Number</key>
+		<integer>441</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>119</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Fin</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Eliminar palabra anterior</string>
+		<key>Command Number</key>
+		<integer>448</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>51</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Suprimir</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Eliminar palabra siguiente</string>
+		<key>Command Number</key>
+		<integer>449</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>117</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Supr</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Aumentar interlineado</string>
+		<key>Command Number</key>
+		<integer>450</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>69</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad +</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Aumentar poco interlineado</string>
+		<key>Command Number</key>
+		<integer>451</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>69</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+Keypad +</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reducir interlineado</string>
+		<key>Command Number</key>
+		<integer>452</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>78</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad -</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reducir menos el interlineado</string>
+		<key>Command Number</key>
+		<integer>453</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>78</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+Keypad -</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Aumentar acercamiento 10% em</string>
+		<key>Command Number</key>
+		<integer>454</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>124</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+Flecha derecha</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Aumentar acercamiento 1% em</string>
+		<key>Command Number</key>
+		<integer>455</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>124</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+Flecha derecha</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reducir acercamiento 10% em</string>
+		<key>Command Number</key>
+		<integer>456</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>123</integer>
+				<key>Key Description</key>
+				<string>Opciun+Mayús+Comando+Flecha izquierda</string>
+				<key>Key Modifiers</key>
+				<integer>3</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reducir acercamiento 1% em</string>
+		<key>Command Number</key>
+		<integer>457</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>123</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+Flecha izquierda</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Aumentar desplazamiento de la línea base</string>
+		<key>Command Number</key>
+		<integer>458</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>126</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+Flecha arriba</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reducir desplazamiento de la línea base</string>
+		<key>Command Number</key>
+		<integer>459</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>125</integer>
+				<key>Key Description</key>
+				<string>Opciun+Comando+Flecha abajo</string>
+				<key>Key Modifiers</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Aumentar escala horizontal</string>
+		<key>Command Number</key>
+		<integer>460</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>88</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad 6</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Reducir escala horizontal</string>
+		<key>Command Number</key>
+		<integer>461</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>85</integer>
+				<key>Key Description</key>
+				<string>Comando+Keypad 3</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Biblioteca</string>
+		<key>Command Number</key>
+		<integer>471</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>103</integer>
+				<key>Key Description</key>
+				<string>F11</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Convertir en símbolo</string>
+		<key>Command Number</key>
+		<integer>472</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>100</integer>
+				<key>Key Description</key>
+				<string>F8</string>
+				<key>Key Modifiers</key>
+				<integer>8</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Probar</string>
+		<key>Command Number</key>
+		<integer>487</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>13</integer>
+				<key>Key Description</key>
+				<string>Comando+Retorno</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Configuración</string>
+		<key>Command Number</key>
+		<integer>489</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>13</integer>
+				<key>Key Description</key>
+				<string>Mayús+Comando+Retorno</string>
+				<key>Key Modifiers</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Editar símbolo</string>
+		<key>Command Number</key>
+		<integer>491</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>69</integer>
+				<key>Key Description</key>
+				<string>Comando+E</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>50%</string>
+		<key>Command Number</key>
+		<integer>499</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>23</integer>
+				<key>Key Description</key>
+				<string>Comando+5</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>100%</string>
+		<key>Command Number</key>
+		<integer>500</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>18</integer>
+				<key>Key Description</key>
+				<string>Comando+1</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>200%</string>
+		<key>Command Number</key>
+		<integer>501</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>19</integer>
+				<key>Key Description</key>
+				<string>Comando+2</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>400%</string>
+		<key>Command Number</key>
+		<integer>502</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>21</integer>
+				<key>Key Description</key>
+				<string>Comando+4</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>800%</string>
+		<key>Command Number</key>
+		<integer>503</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<true/>
+				<key>Key Code</key>
+				<integer>28</integer>
+				<key>Key Description</key>
+				<string>Comando+8</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Number</key>
+		<integer>1634233456</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>63</integer>
+				<key>Key Description</key>
+				<string>Comando+?</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Copiar</string>
+		<key>Command Number</key>
+		<integer>1668247673</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>67</integer>
+				<key>Key Description</key>
+				<string>Comando+C</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Cortar</string>
+		<key>Command Number</key>
+		<integer>1668641824</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>88</integer>
+				<key>Key Description</key>
+				<string>Comando+X</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Pegar</string>
+		<key>Command Number</key>
+		<integer>1885434740</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>86</integer>
+				<key>Key Description</key>
+				<string>Comando+V</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Preferencias...</string>
+		<key>Command Number</key>
+		<integer>1886545254</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>85</integer>
+				<key>Key Description</key>
+				<string>Comando+U</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>Command Name</key>
+		<string>Salir</string>
+		<key>Command Number</key>
+		<integer>1903520116</integer>
+		<key>Command Shortcuts</key>
+		<array>
+			<dict>
+				<key>Is Virtual?</key>
+				<false/>
+				<key>Key Code</key>
+				<integer>81</integer>
+				<key>Key Description</key>
+				<string>Comando+Q</string>
+				<key>Key Modifiers</key>
+				<integer>0</integer>
+			</dict>
+		</array>
+	</dict>
+</array>
+</plist>
