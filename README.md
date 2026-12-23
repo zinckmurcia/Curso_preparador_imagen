@@ -1,0 +1,1 @@
+# Curso_preparador_imagen
